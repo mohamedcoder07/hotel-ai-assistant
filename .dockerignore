@@ -13,3 +13,7 @@ __pycache__/
 notebook.ipynb
 Dockerfile
 .dockerignore
+
+# Documentation (non nécessaire à l'exécution)
+docs/
+README.md
