@@ -8,12 +8,10 @@ Le projet illustre comment un hôtel peut mettre un assistant IA à disposition 
 
 ## ✨ Fonctionnalités
 
-- **Interface type site d'hôtel** : bandeau d'accueil, cartes des chambres, galerie, chat intégré (Streamlit + CSS).
-- **Assistant conversationnel en français** propulsé par un modèle Groq, avec appel d'outil (*function calling*).
-- **Recherche de chambres** par budget, nombre de personnes et vue.
-- **Suggestions cliquables** pour guider les visiteurs qui ne savent pas quoi demander.
-- **Réponses fiables** : l'assistant n'utilise que les données renvoyées par l'outil et n'invente ni prix ni disponibilité.
-- **Prêt pour Docker / AWS** : un seul conteneur, clé API fournie à l'exécution.
+- **Page d'hôtel moderne** : chambres, photos et chat intégré.
+- **Assistant en français** qui recherche les chambres par budget, nombre de personnes et vue.
+- **Suggestions cliquables** pour démarrer la conversation en un clic.
+- **Réponses fiables** : l'assistant s'appuie uniquement sur les données de l'hôtel.
 
 ## 🗂️ Structure du projet
 
