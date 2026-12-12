@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+groq
+python-dotenv
+pytest
+httpx
+streamlit
+requests
