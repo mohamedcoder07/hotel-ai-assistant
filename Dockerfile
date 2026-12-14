@@ -12,8 +12,10 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 
-# 2) Code de l'application (data.json doit rester à côté du code : chemin relatif dans tools.py)
-COPY app.py agent.py tools.py data.json ./
+# 2) Code de l'application 
+COPY app.py agent.py tools.py ./
+COPY vues ./vues
+COPY data ./data
 
 # 3) Exécution avec un utilisateur non-root
 RUN useradd --create-home appuser && chown -R appuser /app

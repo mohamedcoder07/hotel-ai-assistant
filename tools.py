@@ -2,7 +2,7 @@
 import json
 
 def search_rooms(max_price=None, guests=None, view=None, guests_match="exact"):
-    with open("data.json", "r", encoding="utf-8") as f:
+    with open("data/data.json", "r", encoding="utf-8") as f:
         data = json.load(f)
 
     results = []
