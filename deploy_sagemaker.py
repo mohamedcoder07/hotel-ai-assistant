@@ -6,6 +6,7 @@ from sagemaker.huggingface import HuggingFaceModel
 from sagemaker.serverless import ServerlessInferenceConfig
 
 ROLE = "arn:aws:iam::VOTRE_ID:role/VOTRE_ROLE_SAGEMAKER"
+
 model = HuggingFaceModel(
     role=ROLE,
     env={
